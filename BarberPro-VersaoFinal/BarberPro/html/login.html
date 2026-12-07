@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | BarberPro</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/formularios.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="Homepage.html">
+        <img src="Logo.png" alt="Logo BarberPro" />
+        <h2>Barber<span>Pro</span></h2>
+      </a>
+      <nav>
+        <a href="Homepage.html">Início</a>
+        <a href="agendamento.html" class="botao-agendar-menu">Agendar</a>
+      </nav>
+    </header>
+
+    <main class="pagina-formulario">
+      <section class="painel-formulario">
+        <div class="titulo-formulario">
+          <p class="texto-superior">ÁREA DO CLIENTE</p>
+          <h1>Bem-vindo!</h1>
+          <p>Entre para continuar sua experiência.</p>
+        </div>
+
+        <form id="form-login" novalidate>
+          <div class="grupo-campo">
+            <label for="email">E-mail</label>
+            <input
+              class="campo-formulario"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="seuemail@exemplo.com"
+              autocomplete="email"
+              required
+            />
+            <span class="erro-campo" id="erro-email"></span>
+          </div>
+
+          <div class="grupo-campo">
+            <label for="senha">Senha</label>
+            <div class="campo-senha">
+              <input
+                class="campo-formulario"
+                type="password"
+                id="senha"
+                name="senha"
+                placeholder="Digite sua senha"
+                autocomplete="current-password"
+                required
+              />
+              <button
+                class="botao-visualizar"
+                type="button"
+                id="alternar-senha"
+                aria-label="Mostrar senha"
+              >
+                Mostrar
+              </button>
+            </div>
+            <span class="erro-campo" id="erro-senha"></span>
+          </div>
+
+          <button class="botao-principal" type="submit">Entrar</button>
+          <p class="mensagem-formulario" id="mensagem-login" role="status"></p>
+        </form>
+
+        <div class="separador-formulario"></div>
+        <p class="texto-alternativo">Ainda não quer entrar?</p>
+        <a class="botao-secundario" href="agendamento.html"
+          >Ir direto para o agendamento</a
+        >
+        <a class="link-voltar" href="Homepage.html"
+          >Voltar para a página inicial</a
+        >
+      </section>
+    </main>
+
+    <footer class="rodape-formulario">
+      <p>
+        Barber<span>Pro</span> · Mais que um corte, uma experiência de estilo.
+      </p>
+    </footer>
+
+    <script src="../js/login.js"></script>
+  </body>
+</html>

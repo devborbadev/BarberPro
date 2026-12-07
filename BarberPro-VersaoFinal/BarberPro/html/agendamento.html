@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agendamento | BarberPro</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/formularios.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="Homepage.html">
+        <img src="Logo.png" alt="Logo BarberPro" />
+        <h2>Barber<span>Pro</span></h2>
+      </a>
+      <nav>
+        <a href="Homepage.html">Início</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </header>
+
+    <main class="pagina-formulario pagina-agendamento">
+      <section class="painel-formulario painel-agendamento">
+        <div class="titulo-formulario">
+          <p class="texto-superior">RESERVE SEU HORÁRIO</p>
+          <h1>Agendamento</h1>
+          <p>Escolha seu serviço, profissional e horário.</p>
+        </div>
+
+        <div class="indicador-etapas" aria-label="Etapas do agendamento">
+          <span class="etapa-indicador ativo" data-indicador="1">1</span>
+          <span class="linha-indicador"></span>
+          <span class="etapa-indicador" data-indicador="2">2</span>
+          <span class="linha-indicador"></span>
+          <span class="etapa-indicador" data-indicador="3">3</span>
+          <span class="linha-indicador"></span>
+          <span class="etapa-indicador" data-indicador="4">4</span>
+        </div>
+
+        <form id="form-agendamento" novalidate>
+          <section class="etapa-agendamento ativa" data-etapa="1">
+            <h2>Escolha o serviço</h2>
+            <div class="grade-escolhas" id="opcoes-servicos">
+              <button class="cartao-escolha" type="button" data-servico="Cabelo" data-preco="40">
+                <span class="escolha-nome">Cabelo</span>
+                <span class="escolha-descricao">Corte e finalização</span>
+                <strong>R$ 40</strong>
+              </button>
+              <button class="cartao-escolha" type="button" data-servico="Barba" data-preco="25">
+                <span class="escolha-nome">Barba</span>
+                <span class="escolha-descricao">Cuidado e alinhamento</span>
+                <strong>R$ 25</strong>
+              </button>
+              <button class="cartao-escolha" type="button" data-servico="Cabelo + Barba" data-preco="55">
+                <span class="escolha-nome">Cabelo + Barba</span>
+                <span class="escolha-descricao">Experiência completa</span>
+                <strong>R$ 55</strong>
+              </button>
+            </div>
+            <p class="erro-etapa" id="erro-servico"></p>
+          </section>
+
+          <section class="etapa-agendamento" data-etapa="2">
+            <h2>Escolha o barbeiro</h2>
+            <div class="grade-barbeiros" id="opcoes-barbeiros">
+              <button class="cartao-barbeiro-agendamento" type="button" data-barbeiro="João">
+                <img src="BarberJoao.png" alt="João" />
+                <span>João</span>
+              </button>
+              <button class="cartao-barbeiro-agendamento" type="button" data-barbeiro="Pedro">
+                <img src="barberPedro.png" alt="Pedro" />
+                <span>Pedro</span>
+              </button>
+              <button class="cartao-barbeiro-agendamento" type="button" data-barbeiro="Henrique">
+                <img src="BarberHenrique.png" alt="Henrique" />
+                <span>Henrique</span>
+              </button>
+            </div>
+            <p class="erro-etapa" id="erro-barbeiro"></p>
+          </section>
+
+          <section class="etapa-agendamento" data-etapa="3">
+            <h2>Data e horário</h2>
+            <div class="grupo-campo">
+              <label for="data-agendamento">Escolha a data</label>
+              <input class="campo-formulario" type="date" id="data-agendamento" required />
+            </div>
+            <p class="rotulo-horarios">Horários disponíveis</p>
+            <div class="grade-horarios" id="lista-horarios">
+              <p class="aviso-horarios">Escolha uma data para ver os horários.</p>
+            </div>
+            <p class="erro-etapa" id="erro-horario"></p>
+          </section>
+
+          <section class="etapa-agendamento" data-etapa="4">
+            <h2>Seus dados</h2>
+            <div class="grupo-campo">
+              <label for="nome-cliente">Nome completo</label>
+              <input class="campo-formulario" type="text" id="nome-cliente" placeholder="Digite seu nome" autocomplete="name" required />
+            </div>
+            <div class="grupo-campo">
+              <label for="telefone-cliente">Telefone / WhatsApp</label>
+              <input class="campo-formulario" type="tel" id="telefone-cliente" placeholder="(48) 99999-9999" autocomplete="tel" required />
+            </div>
+            <div class="resumo-agendamento">
+              <h3>Resumo do agendamento</h3>
+              <p><span>Serviço</span><strong id="resumo-servico">Não selecionado</strong></p>
+              <p><span>Barbeiro</span><strong id="resumo-barbeiro">Não selecionado</strong></p>
+              <p><span>Data</span><strong id="resumo-data">Não selecionada</strong></p>
+              <p><span>Horário</span><strong id="resumo-horario">Não selecionado</strong></p>
+              <p class="resumo-total"><span>Total</span><strong id="resumo-preco">R$ 0</strong></p>
+            </div>
+            <p class="erro-etapa" id="erro-dados"></p>
+          </section>
+
+          <div class="mensagem-formulario" id="mensagem-agendamento" role="status"></div>
+          <div class="botoes-etapas">
+            <button class="botao-secundario botao-voltar-etapa" type="button" id="voltar-etapa">Voltar</button>
+            <button class="botao-principal" type="button" id="avancar-etapa">Continuar</button>
+          </div>
+        </form>
+
+        <div class="tela-confirmacao" id="tela-confirmacao" hidden>
+          <div class="icone-confirmacao">✓</div>
+          <h2>Solicitação registrada neste navegador!</h2>
+          <p>Este agendamento foi salvo localmente neste dispositivo. A barbearia ainda não recebeu a solicitação.</p>
+          <div class="resumo-agendamento" id="resumo-confirmado"></div>
+          <a class="botao-principal link-botao" href="Homepage.html">Voltar para a página inicial</a>
+          <button class="link-voltar" type="button" id="novo-agendamento">Fazer outro agendamento</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape-formulario">
+      <p>Barber<span>Pro</span> · Mais que um corte, uma experiência de estilo.</p>
+    </footer>
+
+    <script src="../js/agendamento.js"></script>
+  </body>
+</html>

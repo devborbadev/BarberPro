@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberPro</title>
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="Logo.png" alt="Logo BarberPro" />
+        <h2>Barber<span>Pro</span></h2>
+      </div>
+      <nav>
+        <a href="#">Instagram</a>
+        <a href="#">WhatsApp</a>
+        <a href="#como-chegar">Como chegar</a>
+        <a href="login.html" class="botao-agendar-menu">Agendar</a>
+      </nav>
+    </header>
+    <section class="tela-inicial">
+      <h1>Mais que um corte, uma experiência de estilo.</h1>
+      <a href="login.html" class="botao-agendar-horario">Agendar horário</a>
+    </section>
+    <section id="servicos">
+      <h2>Serviços</h2>
+      <div class="lista-cards-servicos">
+        <div class="card-servico">
+          <h3>Cabelo</h3>
+          <p class="preco-servico">R$ 40</p>
+        </div>
+        <div class="card-servico">
+          <h3>Barba</h3>
+          <p class="preco-servico">R$ 25</p>
+        </div>
+        <div class="card-servico">
+          <h3>Cabelo + Barba</h3>
+          <p class="preco-servico">R$ 55</p>
+        </div>
+      </div>
+    </section>
+    <section id="quem-somos" class="secao-fundo-cinza">
+      <h2>Quem somos</h2>
+      <div class="quem-somos-conteudo">
+        <p>
+          A BarberPro nasceu com o propósito de oferecer uma experiência
+          diferenciada no mercado da barbearia. Nosso compromisso é unir
+          qualidade, confiança e profissionalismo em cada atendimento.
+          Valorizamos a satisfação dos nossos clientes e o trabalho dos nossos
+          barbeiros, buscando sempre inovação, excelência e atenção aos
+          detalhes. Mais do que uma barbearia, queremos construir relações
+          duradouras e proporcionar a cada cliente uma experiência única.
+        </p>
+
+        <div class="foto-fachada">
+          <img src="BarberProFachada.png" alt="Foto Barbearia" />
+        </div>
+      </div>
+    </section>
+    <section id="barbeiros">
+      <h2>Nossos barbeiros</h2>
+      <div class="lista-cards-barbeiros">
+        <div class="card-barbeiro">
+          <div class="foto-barbeiro">
+            <img src="BarberJoao.png" alt="João" />
+          </div>
+          <h3>João</h3>
+        </div>
+
+        <div class="card-barbeiro">
+          <div class="foto-barbeiro">
+            <img src="barberPedro.png" alt="Pedro" />
+          </div>
+          <h3>Pedro</h3>
+        </div>
+
+        <div class="card-barbeiro">
+          <div class="foto-barbeiro">
+            <img src="BarberHenrique.png" alt="Henrique" />
+          </div>
+          <h3>Henrique</h3>
+        </div>
+      </div>
+    </section>
+    <section id="como-chegar" class="secao-fundo-cinza">
+      <h2>Como chegar</h2>
+      <p>vira profissional dos mapa e descobre</p>
+      <p>todo dia, ngm vai descansar, das 09h às 19h</p>
+      <div id="mapa" class="foto-mapa" role="application" aria-label="Mapa da localização da BarberPro"></div>
+
+      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+      <script src="../js/script.js"></script>
+    </section>
+  </body>
+</html>

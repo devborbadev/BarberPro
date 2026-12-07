@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | BarberPro</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/formularios.css" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="Homepage.html">
+      <img src="Logo.png" alt="Logo BarberPro" />
+      <h2>Barber<span>Pro</span></h2>
+    </a>
+    <nav><a href="Homepage.html">Ver site</a></nav>
+  </header>
+  <main class="pagina-admin">
+    <div class="admin-container">
+      <div class="admin-topo">
+        <div><h1>Painel administrativo</h1><p>Gerencie os dados da sua barbearia.</p></div>
+        <button class="admin-sair" id="sair-admin">Sair do painel</button>
+      </div>
+      <div class="admin-cards">
+        <div class="admin-card"><span>Total de agendamentos</span><strong id="total-agendamentos">0</strong></div>
+        <div class="admin-card"><span>Serviços cadastrados</span><strong id="total-servicos">0</strong></div>
+        <div class="admin-card"><span>Barbeiros cadastrados</span><strong id="total-barbeiros">0</strong></div>
+      </div>
+      <div class="admin-abas">
+        <button class="admin-aba ativa" data-aba="agendamentos">Agendamentos</button>
+        <button class="admin-aba" data-aba="servicos">Serviços e preços</button>
+        <button class="admin-aba" data-aba="barbeiros">Barbeiros</button>
+      </div>
+      <section class="admin-painel ativo" id="painel-agendamentos">
+        <h2>Agendamentos</h2>
+        <div id="lista-agendamentos"></div>
+      </section>
+      <section class="admin-painel" id="painel-servicos">
+        <h2>Serviços e preços</h2>
+        <form class="admin-form" id="form-servico">
+          <input id="nome-servico" placeholder="Nome do serviço" required />
+          <input id="preco-servico" type="number" min="0" step="0.01" placeholder="Preço (R$)" required />
+          <button class="admin-botao" type="submit">Adicionar serviço</button>
+        </form>
+        <div class="admin-lista" id="lista-servicos"></div>
+      </section>
+      <section class="admin-painel" id="painel-barbeiros">
+        <h2>Barbeiros</h2>
+        <form class="admin-form" id="form-barbeiro">
+          <input id="nome-barbeiro" placeholder="Nome do barbeiro" required />
+          <input id="foto-barbeiro" placeholder="Nome da imagem (opcional)" />
+          <button class="admin-botao" type="submit">Adicionar barbeiro</button>
+        </form>
+        <div class="admin-lista" id="lista-barbeiros"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="rodape-formulario"><p>Barber<span>Pro</span> · Painel administrativo</p></footer>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
